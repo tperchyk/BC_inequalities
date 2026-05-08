@@ -1,0 +1,67 @@
+MedCodeID	Term
+12029301000006114	Sexual relationship problem due to gender identity confusion
+12119501000006119	Referral to gender identity clinic
+12119511000006116	Seen in gender identity clinic
+12119521000006112	Did not attend gender identity clinic
+12204951000006110	Gender incongruence
+13509261000006115	Non-binary gender
+13934741000006113	Gender confirmation top surgery
+13934761000006112	Gender affirming top surgery
+13934771000006117	Gender confirmation bottom surgery
+13967661000006118	Bilateral mastectomy for female to male transsexual
+13967681000006111	Bilateral mastectomy for FTM (female to male) transsexual
+14090111000006119	Gender affirming surgery
+14146371000006111	Transgender health service
+14683541000006111	Excision of bilateral breasts for female to male transsexual
+14803361000006110	Non-binary gender identity
+14803381000006117	Gender identity
+3382951000006118	Adult gender identity disorder, sexually attracted to females
+3591271000006112	Adult gender identity disorder, sexually attracted to both sexes
+2785541000006112	Gender identity disorder of adulthood
+2897321000006117	Gender assignment surgery
+3437821000006115	Gender identity disorder of adolescence
+4021031000006114	Gender identity dysphoria
+5697251000006110	Gender identity observations
+6899221000006115	Gender determination by chromosome analysis
+7789711000006117	Gender reassignment surgery
+9482901000006112	Gender dysphoria in childhood
+9482911000006110	Gender identity dysphoria in childhood
+9482931000006116	Gender dysphoria in adolescence and adulthood
+9482941000006114	Gender identity dysphoria in adolescence and adulthood
+7789731000006111	Operation for sexual transformation
+7480251000006114	Previously heterosexual transsexual
+7480261000006111	Previously homosexual transsexual
+6746241000006112	Surgically transgendered transsexual
+9482161000006111	Transgender
+9482171000006116	Transgender identity
+420552015	Gender reassignment patient
+45781000006119	Operations for sexual transformation
+278517011	Other specified operation for sexual transformation
+278518018	Operation for sexual transformation NOS
+95121000006110	Transsexual
+95171000006111	Trans-sexuality with unspecified sexual history
+95141000006115	Trans-sexuality with asexual history
+95161000006116	Trans-sexuality with homosexual history
+95151000006118	Trans-sexuality with heterosexual history
+95131000006113	Trans-sexualism NOS
+295119010	Gender role disorder of adolescent or adult
+1591631000006115	Gender reassignment patient
+2007661000006116	Non-binary gender
+2003021000006114	Seen in gender identity clinic
+370377016	Desire to become member of the opposite sex
+2158982013	Female-to-male transsexual
+3298557013	Female to male transsexual person on hormone therapy
+424018015	Gender identity finding
+2158981018	Male-to-female transsexual
+3298519013	Male to female transsexual person on hormone therapy
+2227021000000113	Referral to LGBT (lesbian, gay, bisexual and transgender) service
+2158984014	Surgically transgendered transsexual, female-to-male
+2158983015	Surgically transgendered transsexual, male-to-female
+2158979015	Transsexual
+296515015	Gender identity disorder
+429301000006117	[X]Transsexualism
+388001000006110	Gender identity disorder of childhood
+296518018	[X]Other gender identity disorders
+296519014	[X]Gender identity disorder, unspecified
+388031000006119	[X]Gender-role disorder NOS
+1927781000006117	Gender dysphoria

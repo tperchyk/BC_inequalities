@@ -1,0 +1,500 @@
+MedCodeID	Term
+3527206014	Secondary psychotic syndrome with hallucinations and delusions
+3515942013	Postpartum psychosis in remission
+2729751000000118	Recurrent depression with current severe episode and psychotic features
+2730051000000114	Mania with mood-congruent psychotic features
+2730071000000117	Mania with mood-incongruent psychotic features
+2730091000000118	Mania with psychotic features
+12059201000006117	Bipolar disorder, most recent episode depression
+12059211000006119	Bipolar disorder, most recent episode manic
+12059221000006110	Bipolar affective disorder, most recent episode mixed
+12059241000006115	Bipolar I disorder, most recent episode manic
+12059251000006118	Bipolar I disorder, most recent episode depression
+12115591000006111	Referral for cognitive behavioural therapy for psychosis
+12115601000006115	Referral for CBTp (cognitive behavioural therapy for psychosis)
+12480451000006112	[X]Schizophrenia, schizotypal and delusional disorders
+12736721000006110	FEP - first episode psychosis
+13911951000006118	Rapid cycling bipolar II disorder
+4763641000006116	Acute exacerbation of chronic disorganised schizophrenia
+4763661000006117	Acute exacerbation of chronic disorganized schizophrenia
+4763911000006114	Acute exacerbation of subchronic schizoaffective schizophrenia
+4763921000006118	Acute exacerbation of chronic schizoaffective schizophrenia
+5568191000006118	Acute polymorphic psychotic disorder
+7696261000006113	Acute polymorphic psychotic disorder with symptoms of schizophrenia
+2782051000006112	Bipolar I disorder, most recent episode manic with catatonic features
+3006671000006118	Bipolar I disorder, most recent episode hypomanic
+3854401000006113	Bipolar 2 disorder
+3886291000006119	Bipolar disorder, in remission
+4767311000006117	Bipolar affective disorder, current episode mixed
+5435901000006117	Bipolar
+6357571000006119	Bipolar 1 disorder
+7849081000006116	Bipolar type I disorder currently in full remission
+3527771000006116	Bouffée délirante
+2586801000006115	Brief psychotic disorder
+2705561000006112	Chronic disorganised schizophrenia
+2705571000006117	Chronic disorganized schizophrenia
+2976051000006113	Chronic undifferentiated schizophrenia
+3656651000006111	Chronic residual schizophrenia
+3788101000006118	Chronic undifferentiated schizophrenia with acute exacerbations
+3862661000006112	Chronic schizophrenia
+4763751000006112	Chronic catatonic schizophrenia with acute exacerbation
+4763791000006118	Chronic paranoid schizophrenia with acute exacerbation
+6201561000006118	Cotard's syndrome
+5128631000006110	Cutaneous monosymptomatic delusional psychosis
+2531671000006114	Delusional thoughts
+2531681000006112	Delusional ideas
+5128641000006117	Delusions of parasitosis
+5128651000006115	Delusions of infestation
+5128661000006118	Delusion of foul odour
+5128691000006114	Delusional hyperhidrosis
+5247211000006115	Delusional mood
+5645621000006116	De Clerambault's syndrome
+7515091000006113	Delusional disorder in remission
+3005591000006114	Disorganised schizophrenia in remission
+3005601000006118	Disorganized schizophrenia in remission
+3005611000006115	Disorganized schizophrenia, in remission
+3068121000006112	Disorganised schizophrenia
+3068131000006110	Disorganized schizophrenia
+3504731000006119	FolieÃ deux
+3504781000006118	FolieEdeux
+3267191000006117	Grandiose delusion disorder
+3116711000006110	Involutional paraphrenia
+5614121000006115	Involutional paranoid state
+3760411000006111	Jealous delusion disorder
+4763861000006116	Latent schizophrenia, in remission
+6890801000006117	Late onset schizophrenia
+7127661000006118	Major depressive disorder, single episode, severe with psychotic features
+7860831000006112	Manic symptoms with primary psychotic disorder
+7882721000006118	Major depression with psychotic features
+2717981000006118	MDI-Manic-depressiveillness
+3169541000006113	Mild bipolar I disorder, single manic episode
+4196201000006119	Mixed bipolar I disorder in full remission
+5106071000006112	Mild postnatal psychosis
+5517971000006118	Mixed schizophrenic and affective psychosis
+8235161000006110	Mixed bipolar affective disorder, in partial remission
+7860791000006117	Negative symptoms with primary psychotic disorder
+8232541000006114	Non-organic psychosis in remission
+5023451000006115	Organic bipolar disorder
+2501991000006111	Paranoid reaction
+2587491000006110	Paranoid organic state
+3527411000006119	Paranoid schizophrenia, in remission
+3555731000006114	Paraphrenic schizophrenia
+4941461000006118	Paranoid delusion
+2502001000006113	Persecutory delusion
+3956691000006118	Persecutory delusion disorder
+2790111000006113	Postnatal psychosis
+5023901000006110	Post-schizophrenic depression
+7860771000006118	Positive symptoms with primary psychotic disorder
+5933701000006116	Profile of mood states, bipolar
+3627341000006115	Psychosis
+3700911000006115	Psychotic depression
+9326201000006116	Psychosis in pregnancy
+8041781000006111	Rapid cycling bipolar I disorder
+2916361000006118	Restzustand
+5023391000006116	Reactive psychosis
+8089301000006110	Reactive depressive psychosis, single episode
+8232591000006117	Recurrent major depressive episodes, severe, with psychosis, psychosis in remission
+8237821000006118	Recurrent manic episodes, in remission
+2577941000006118	Schizophrenia, inremission
+3000261000006112	Schizoptypal disorder
+3118041000006112	Schizoaffective disorder, bipolar type
+3878611000006116	Schizophreniform psychosis, depressive type
+3946141000006118	Schizophreniform disorder
+4082931000006110	Schizophrenic reaction
+4196171000006118	Schizophrenia, catatonic, inremission
+4763691000006113	Schizophrenia, catatonic
+4763701000006113	Schizophrenic flexibilatis cerea
+4763941000006113	Schizoaffective schizophrenia, in remission
+4763951000006110	Schizophrenia, schizoaffective, inremission
+5248961000006113	Schizophrenic prodrome
+5524571000006112	Schizophreniform psychosis, manic type
+2821731000006115	Severe major depression, single episode, with psychotic features, mood-incongruent
+2957311000006113	Severe recurrent major depression with psychotic features
+2960491000006119	Severe manic bipolar I disorder with psychotic features
+3042901000006110	Severe major depression with psychotic features, mood-congruent
+3174001000006110	Severe bipolar I disorder, single manic episode with psychotic features
+3468391000006115	Severe bipolar I disorder, most recent episode depressed with psychotic features
+3497641000006117	Severe bipolar I disorder, most recent episode depressed without psychotic features
+3767531000006119	Severe major depression, single episode, with psychotic features, mood-congruent
+5106081000006110	Severe postnatal psychosis
+7127651000006115	Severe major depression, single episode, with psychotic features
+3504741000006112	Shared psychotic disorder
+8232571000006118	Single major depressive episode, severe, with psychosis, psychosis in remission
+3036131000006117	Somatic delusion disorder
+3036141000006110	Somatic delusion
+2726261000006113	Subchronic disorganised schizophrenia with acute exacerbations
+2726271000006118	Subchronic disorganized schizophrenia with acute exacerbations
+2938951000006113	Subchronic disorganised schizophrenia
+2938961000006110	Subchronic disorganized schizophrenia
+4196151000006111	Subchronic schizophrenia with acute exacerbations
+4763731000006117	Subchronic catatonic schizophrenia with acute exacerbation
+4763771000006119	Subchronic paranoid schizophrenia with acute exacerbation
+4763891000006112	Subchronic schizoaffective schizophrenia
+3504761000006111	Symbiotic psychosis
+3137261000006111	Undifferentiated schizophrenia in remission
+251628010	H/O:schizophrenia
+1780205015	H/O:manicdepressivedisorder
+300411000000110	H/O:psychosis
+501492014	Hallucinations
+253124017	Morbid jealousy
+480834016	Delusions
+4569010	Delusion
+1452014	Delusion of persecution
+369805011	Grandiose delusions
+2548181016	Paranoid ideation
+2157096015	Manic mood
+2549129012	O/E - paranoid delusions
+2549426013	O/E - delusion of persecution
+402504012	Psychotic condition, insight present
+215691000006112	Poor insight into psychotic condition
+300931000000113	Referral to psychosis early intervention service
+1485215015	On severe mental illness register
+42731000006112	Organic psychotic condition
+42191000006110	Organic delusional syndrome
+42201000006113	Organic hallucinosis syndrome
+294714016	Postpartum psychosis
+882251000006117	Puerperal psychosis
+294717011	Other chronic organic psychoses
+294720015	Other specified chronic organic psychoses
+294721016	Chronic organic psychosis NOS
+294722011	Other specified organic psychoses
+294723018	Organic psychoses NOS
+294724012	Non-organic psychoses
+294725013	Schizophrenic disorders
+882281000006113	Schizophrenic psychoses NOS
+882291000006111	Schizophrenic psychoses
+294727017	Simple schizophrenia
+294726014	Schizophrenia simplex
+294728010	Unspecified schizophrenia
+28758018	Subchronic schizophrenia
+1234861017	Chronic schizophrenic
+294730012	Acute exacerbation of subchronic schizophrenia
+294731011	Acute exacerbation of chronic schizophrenia
+9225016	Schizophrenia in remission
+294734015	Simple schizophrenia NOS
+819351000006115	Hebephrenic schizophrenia
+294735019	Unspecified hebephrenic schizophrenia
+294736018	Subchronic hebephrenic schizophrenia
+294737010	Chronic hebephrenic schizophrenia
+294738017	Acute exacerbation of subchronic hebephrenic schizophrenia
+294739013	Acute exacerbation of chronic hebephrenic schizophrenia
+294740010	Hebephrenic schizophrenia in remission
+294741014	Hebephrenic schizophrenia NOS
+294742019	Catatonic schizophrenia
+294744018	Unspecified catatonic schizophrenia
+71539017	Subchronic catatonic schizophrenia
+114616017	Chronic catatonic schizophrenia
+294750011	Acute exacerbation of subchronic catatonic schizophrenia
+294751010	Acute exacerbation of chronic catatonic schizophrenia
+178723016	Catatonic schizophrenia in remission
+294753013	Catatonic schizophrenia NOS
+107878010	Paranoid schizophrenia
+294754019	Unspecified paranoid schizophrenia
+132503015	Subchronic paranoid schizophrenia
+52897013	Chronic paranoid schizophrenia
+294757014	Acute exacerbation of subchronic paranoid schizophrenia
+294758016	Acute exacerbation of chronic paranoid schizophrenia
+105029017	Paranoid schizophrenia in remission
+294760019	Paranoid schizophrenia NOS
+401763015	Acute schizophrenic episode
+294764011	Latent schizophrenia
+294765012	Unspecified latent schizophrenia
+294766013	Subchronic latent schizophrenia
+294767016	Chronic latent schizophrenia
+294768014	Acute exacerbation of subchronic latent schizophrenia
+294769018	Acute exacerbation of chronic latent schizophrenia
+294770017	Latent schizophrenia in remission
+294771018	Latent schizophrenia NOS
+43595011	Residual schizophrenia
+169061000006112	Restzustand - schizophrenia
+155141000006116	Schizoaffective schizophrenia
+294773015	Cyclic schizophrenia
+882301000006112	Acute schizo affective psychosis
+78531000006116	Unspecified schizo-affective schizophrenia
+123611000006110	Subchronic schizo-affective schizophrenia
+556631000006116	Chronic schizoaffective schizophrenia
+456801000006115	Acute exacerbation subchronic schizo-affective schizophrenia
+456731000006115	Acute exacerbation of chronic schizo-affective schizophrenia
+155151000006119	Schizoaffective schizophrenia in remission
+155161000006117	Schizo-affective schizophrenia NOS
+401764014	Other schizophrenia
+294788013	Cenesthopathic schizophrenia
+1219653018	Atypical schizophrenia
+294787015	Coenesthopathic schizophrenia
+294789017	Other schizophrenia NOS
+294790014	Schizophrenia
+473201000006114	Mood disorder
+513871000006118	Bipolar disorder
+613791000006115	Depressive psychoses
+223601000000119	Manic psychosis
+882311000006110	Manic-depressive psychoses
+401765010	Manic disorder, single episode
+789221000006116	Hypomanic psychoses
+882321000006119	Mania/hypomania
+294802018	Single manic episode, unspecified
+294803011	Single manic episode, mild
+294804017	Single manic episode, moderate
+294805016	Single manic episode, severe
+294806015	Single manic episode, severe, with psychosis
+294807012	Single manic episode in partial remission
+294808019	Single manic episode in full remission
+294809010	Manic disorder, single episode NOS
+294810017	Recurrent manic episodes
+294811018	Recurrent manic episodes, unspecified
+294812013	Recurrent manic episodes, mild
+294813015	Recurrent manic episodes, moderate
+182871000006115	Recurrent manic episodes, severe
+294815010	Recurrent manic episodes, severe, with psychosis
+182861000006110	Recurrent manic episodes, in partial remission
+294817019	Recurrent manic episodes, in full remission
+294818012	Recurrent manic episode NOS
+294828015	Single major depressive episode, severe, with psychosis
+294840015	Recurrent major depressive episodes, severe, with psychosis
+513801000006112	Bipolar affective disorder, current episode manic
+294847017	Manic-depressive - now manic
+294848010	Bipolar affective disorder, currently manic, unspecified
+294849019	Bipolar affective disorder, currently manic, mild
+294850019	Bipolar affective disorder, currently manic, moderate
+513691000006116	Severe manic bipolar I disorder without psychotic features
+513701000006116	Bipolar affect disord, currently manic,severe with psychosis
+513741000006119	Manic bipolar I disorder in partial remission
+513811000006110	Bipolar affective disorder, currently manic, in full remission
+294858014	Bipolar affective disorder, currently manic, NOS
+513751000006117	Bipolar affective disorder, current episode depression
+294860011	Manic-depressive - now depressed
+294861010	Bipolar affective disorder, currently depressed, unspecified
+294862015	Bipolar affective disorder, currently depressed, mild
+294863013	Bipolar affective disorder, currently depressed, moderate
+513731000006112	Bipolar affect disord, now depressed, severe, no psychosis
+513721000006114	Bipolar affect disord, now depressed, severe with psychosis
+513711000006118	Depressed bipolar I disorder in partial remission
+513861000006113	Bipolar affective disorder, currently depressed, in full remission
+294868016	Bipolar affective disorder, currently depressed, NOS
+294869012	Mixed bipolar affective disorder
+294870013	Mixed bipolar affective disorder, unspecified
+294871012	Mixed bipolar affective disorder, mild
+294872017	Mixed bipolar affective disorder, moderate
+701071000006111	Mixed bipolar affective disorder, severe
+294874016	Mixed bipolar affective disorder, severe, with psychosis
+701051000006118	Mixed bipolar affective disorder, partial/unspec remission
+294876019	Mixed bipolar affective disorder, in full remission
+294877011	Mixed bipolar affective disorder, NOS
+294880012	Unspecified bipolar affective disorder
+294881011	Unspecified bipolar affective disorder, unspecified
+294882016	Mild bipolar disorder
+294883014	Moderate bipolar disorder
+82151000006114	Severe bipolar disorder without psychotic features
+82171000006116	Severe bipolar disorder with psychotic features
+82091000006116	Bipolar disorder in partial remission
+294887010	Bipolar disorder in full remission
+294888017	Unspecified bipolar affective disorder, NOS
+294891017	Other and unspecified manic-depressive psychoses
+294892012	Unspecified manic-depressive psychoses
+294893019	Atypical manic disorder
+294895014	Mixed bipolar I disorder
+294896010	Other and unspecified manic-depressive psychoses NOS
+294897018	Affective psychosis
+294898011	Unspecified affective psychoses NOS
+294902017	Other affective psychosis NOS
+243361000006117	Paranoid states
+294904016	Simple paranoid state
+401768012	Chronic paranoid psychosis
+161371000006118	Sander's disease
+44335019	Paraphrenia
+294909014	Shared paranoid disorder
+294908018	Folie a deux
+882331000006116	Paranoia
+294910016	Other paranoid states
+294911017	Paranoia querulans
+294912012	Other paranoid states NOS
+294913019	Paranoid psychosis NOS
+25461000006115	Other nonorganic psychoses
+346896012	Reactive psychoses
+294917018	Reactive depressive psychosis
+294918011	Psychotic reactive depression
+294919015	Acute hysterical psychosis
+401770015	Acute paranoid reaction
+523481000006114	Bouffee delirante
+294924017	Psychogenic paranoid psychosis
+294926015	Other reactive psychoses
+294927012	Psychogenic stupor
+10122017	Brief reactive psychosis
+294929010	Other reactive psychoses NOS
+223611000000117	Non-organic psychosis
+346895011	Psychotic disorder
+294933015	Psychoses with origin in childhood
+119579013	Disintegrative psychosis
+294938012	Active disintegrative psychoses
+294939016	Residual disintegrative psychoses
+294942010	Other childhood psychoses
+294943017	Atypical childhood psychoses
+294944011	Borderline psychosis of childhood
+294945012	Other childhood psychoses NOS
+401772011	Child psychosis NOS
+346955013	Childhood schizophrenia NOS
+294949018	Other specified non-organic psychoses
+401771016	Non-organic psychosis NOS
+853201000006116	Obsessionalcompulsivepsychosis
+981141000006111	Delusions
+1976891000006110	Hebephrenicschizophrenia,other
+1975081000006110	Undifferentiated schizophrenia, complete remission
+1975211000006110	Post-schizophrenic depression, episodic with progressive deficit
+1975441000006110	Residual schizophrenia, incomplete remission
+1975601000006110	Simple schizophrenia, complete remission
+1976961000006110	Schizophrenia, unspecified, other
+851691000006114	Hypomanic
+851701000006114	Paranoid
+403991000006117	Organic hallucinosis
+403961000006113	Organic delusional disorder
+418191000006113	[X]Paranoid organic state
+1495055011	[X]Right hemispheric organic affective disorder
+404041000006111	[X]Organic psychosis NOS
+428451000006119	[X]SymptomaticpsychosisNOS
+296022017	[X]Schizophrenia, schizotypal and delusional disorders
+425601000006114	[X]Schizophrenia
+418221000006118	[X]Paranoid schizophrenia
+418261000006112	[X]Paraphrenic schizophrenia
+388741000006110	[X]Hebephrenic schizophrenia
+378051000006119	[X]Disorganised schizophrenia
+370451000006110	[X]Catatonic schizophrenia
+370461000006112	[X]Catatonic stupor
+425641000006111	[X]Schizophrenic catalepsy
+425651000006113	[X]Schizophrenic catatonia
+294743012	[X]Schizophrenic flexibilatis cerea
+296031017	Undifferentiated schizophrenia
+366571000006114	[X]Atypical schizophrenia
+423041000006119	[X]Post-schizophrenic depression
+424841000006113	[X]Residual schizophrenia
+371031000006115	[X]Chronic undifferentiated schizophrenia
+424931000006113	[X]Restzustand schizophrenic
+426881000006111	[X]Simple schizophrenia
+401855010	[X]Other schizophrenia
+370631000006117	[X]Cenesthopathic schizophrenia
+425681000006117	[X]Schizophreniform disord NOS
+425711000006116	[X]Schizophrenifrm psychos NOS
+296040018	[X]Schizophrenia, unspecified
+401856011	Schizotypal personality disorder
+395031000006114	[X]Latent schizophrenic reaction
+367951000006113	Borderline schizophrenia
+395021000006111	[X]Latent schizophrenia
+423271000006116	Prepsychotic schizophrenia
+423471000006117	Prodromal schizophrenia
+423731000006114	[X]Pseudoneurotic schizophrenia
+423741000006116	[X]Pseudopsychopathic schizophrenia
+425731000006110	[X]Schizotypal personality disorder
+419861000006117	Persistent delusional disorder
+215841000000114	Delusional disorder
+215851000000112	[X]Paranoid psychosis
+418231000006115	[X]Paranoidstate
+418251000006110	Late paraphrenia
+425921000006114	[X]SensitiverBeziehungswahn
+215871000000115	[X]Paranoia
+914471000006113	[X]Delusional misidentification syndrome
+914461000006118	[X]Capgras syndrome
+967791000006111	[X]Cotard syndrome
+1667581000000114	[X]Paranoid state in remission
+401857019	[X]Other persistent delusional disorders
+376501000006110	[X]Delusional dysmorphophobia
+394461000006110	[X]Involutional paranoid state
+418181000006110	[X]Paranoia querulans
+296066015	[X]Persistent delusional disorder, unspecified
+362391000006117	Acute polymorphic psychotic disorder without symptoms of schizophrenia
+367961000006110	[X]Bouffee delirante
+376271000006119	[X]Cycloid psychosis
+362381000006115	Acute polymorphic psychotic disorder co-occurrent with symptoms of schizophrenia
+367971000006115	[X]Bouffee delirante with symptoms of schizophrenia
+376281000006116	Cycloid psychosis
+362421000006113	Acute schizophrenia-like psychotic disorder
+368001000006112	[X]Brief schizophreniform disorder
+368011000006110	[X]Brief schizophrenifrm psych
+403611000006116	[X]Oneirophrenia
+425671000006115	[X]Schizophrenic reaction
+401859016	[X]Other acute predominantly delusional psychotic disorders
+424071000006112	[X]Psychogenic paranoid psychosis
+424511000006112	[X]Reactive psychosis
+387071000006117	[X]Folie a deux
+425541000006110	Schizoaffective disorder
+425511000006111	Schizoaffective disorder, manic type
+425571000006119	[X]Schizoaffective psychosis, manic type
+425701000006119	[X]Schizophreniform psychosis, manic type
+425501000006113	Schizoaffective disorder, depressive type
+425561000006114	[X]Schizoaffective psychosis, depressive type
+425691000006119	[X]Schizophreniform psychosis, depressive type
+425521000006115	Schizoaffective disorder, mixed type
+376251000006112	[X]Cyclic schizophrenia
+398631000006113	Mixed schizophrenic and affective pschosis
+296095012	[X]Other schizoaffective disorders
+296096013	[X]Schizoaffective disorder, unspecified
+425551000006112	[X]Schizoaffective psychosis NOS
+1667591000000111	[X]Nonorganic psychosis in remission
+412201000006113	[X]Other nonorganic psychotic disorders
+370981000006112	[X]Chronic hallucinatory psychosis
+401862018	[X]Unspecified nonorganic psychosis
+424231000006116	Psychotic
+396741000006113	[X]Manic episode
+367151000006111	[X]Bipolar disorder, single manic episode
+389401000006111	Hypomania
+296110017	Mania
+401863011	[X]Mania with psychotic symptoms
+396701000006111	[X]Mania with mood-congruent psychotic symptoms
+396711000006114	[X]Mania with mood-incongruent psychotic symptoms
+396761000006112	[X]Manic stupor
+296118012	[X]Other manic episodes
+401864017	[X]Manic episode, unspecified
+396691000006111	[X]Mania NOS
+367101000006112	Bipolar affective disorder
+396791000006116	Manic-depressive illness
+396801000006115	Manic-depressive psychosis
+396071000006119	[X]Manic-depressive reaction
+367111000006110	Bipolar affective disorder, current episode hypomanic
+367081000006116	[X]Bipolar affect disorder cur epi manic wout psychotic symp
+367071000006119	Bipolar affective disorder, currently manic, severe, with psychosis
+367091000006118	[X]Bipolar affect disorder cur epi mild or moderate depressn
+367051000006112	Severe depressed bipolar I disorder without psychotic features
+367061000006114	Psychosis and severe depression co-occurrent and due to bipolar affective disorder
+367121000006119	[X]Bipolar affective disorder, current episode mixed
+296130018	Bipolar disorder in remission
+1785851000006110	Bipolar I disorder
+1785861000006112	Bipolar II disorder
+1785871000006117	[X]Bipolar II disorder
+401865016	[X]Other bipolar affective disorders
+367161000006113	[X]Bipolar II disorder
+424661000006111	[X]Recurrent manic episodes
+296135011	[X]Bipolar affective disorder, unspecified
+401869010	[X]Severe depressive episode with psychotic symptoms
+426921000006115	[X]Single episode of major depression and psychotic symptoms
+426951000006112	[X]Single episode of psychogenic depressive psychosis
+426961000006114	[X]Single episode of psychotic depression
+426981000006116	[X]Single episode of reactive depressive psychosis
+1715191000006112	Severe major depression with psychotic features
+1755901000006112	[X]Single major depressive episode, severe, with psychosis, psychosis in remission
+1755911000006110	[X]Recurrent major depressive episodes, severe, with psychosis, psychosis in remission
+396771000006117	[X]Manic-depresspsychosis,depressd,nopsychoticsymptoms
+424571000006115	[X]Recurrent depress disorder cur epi severe with psyc symp
+379771000006116	[X]Endogenous depression with psychotic symptoms
+396781000006119	[X]Manic-depress psychosis,depressed type+psychotic symptoms
+424541000006111	[X]Recurr severe episodes/major depression+psychotic symptom
+424551000006113	[X]Recurr severe episodes/psychogenic depressive psychosis
+424671000006116	[X]Recurrent severe episodes of psychotic depression
+424681000006118	Recurrent reactive depressive episodes, severe, with psychosis
+398541000006116	Bipolar affective disorder , current episode mixed
+362781000006116	[X]AffectivepsychosisNOS
+389451000006110	[X]Hysterical psychosis
+2532965018	Erotomania
+424281000006115	[X]Puerperal psychosis NOS
+389681000006116	[X]Infantile psychosis
+366551000006116	[X]Atypical childhood psychosis
+377461000006113	[X]Disintegrative psychosis
+428441000006116	[X]Symbiotic psychosis
+425581000006116	[X]Schizoid disorder of childhood
+499799011	Visual hallucinations
+1807561000006117	Psychotic symptom
+317003012	[D]Hallucinations
+317004018	Auditory hallucinations
+317008015	[D]Visual hallucinations
+317009011	[D]Hallucinations NOS
+317648012	Abnormal lithium level in blood
+318027012	[X]Other hallucinations
+460273017	[V]Personalhistoryofschizophrenia
+1227584015	[V]Personal history of manic-depressive psychosis
+5023961000006111	Manic

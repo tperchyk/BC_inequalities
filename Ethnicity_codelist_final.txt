@@ -1,0 +1,326 @@
+MedCodeID	Term
+12485181000006118	Ethnic group not given - patient refused
+14500771000006113	New Zealand Maori
+3761031000006117	Atacamenos
+3614451000006110	Austrians
+3676561000006114	Brazilian Indians
+4740241000006117	British ethnic minority specified (NMO)
+4740261000006118	British ethnic minority unspecified (NMO)
+2971841000006112	Bulgarian
+2722611000006114	Caucasian
+6846371000006111	Caucasian
+4917081000006119	Central African Republic
+2912851000006114	English
+8406531000006110	Ethnicity not stated
+6853091000006117	European
+3748491000006113	Filipinos
+2622351000006111	Germans
+2521561000006117	Greeks
+3552211000006118	Hungarian
+2849971000006118	Indonesians
+3548651000006118	Indians (Hindi-speaking)
+2944331000006113	Iraqi
+3637821000006117	Irani
+3009521000006110	Italians
+4740341000006112	Other ethnic, Black/White origin
+4740361000006111	Other ethnic, Asian/White origin
+4740381000006118	Other ethnic, mixed white origin
+4740401000006118	Other ethnic, other mixed origin
+2958771000006116	Poles
+7590171000006117	Punjabi
+7779801000006116	Roma
+3885061000006111	Russians
+2559861000006115	Senegalese
+3244711000006110	Somalis
+2956271000006111	Spaniards
+7953251000006110	Ukrainian
+2737641000006113	Welsh
+250222012	European origin
+250223019	African origin
+250224013	Asian origin
+250225014	North American origin
+250226010	South American origin
+250227018	Australian origin
+250228011	Indian origin
+250229015	Middle Eastern origin
+250230013	Far Eastern origin
+250231012	West Indian origin
+196641000006110	Caucasian race
+196621000006115	Arabs
+196651000006112	RACE: Chinese
+196661000006114	Japanese
+196671000006119	Koreans
+196701000006118	Oriental
+196601000006113	Afro-Caribbean
+196631000006117	RACE: Bangladeshi
+196681000006116	Mixed racial group
+250243013	Race: West indian
+196611000006111	Afro-Caucasian
+196721000006111	RACE: Pakistani
+2537217015	Race: White
+196731000006114	Unknown racial group
+196691000006118	Race not stated
+713341000000111	British Israelite
+253629014	O/E - Europeanoid
+253630016	O/E - Negroid
+402434017	O/E - Mongoloid origin
+412016016	O/E - Asian origin
+253634013	O/E - Australoid
+253635014	O/E - ethnic group NOS
+308131000000114	Patient ethnicity unknown
+158341000000117	British or mixed British - ethnic category 2001 census
+1063981000000117	White British - ethnic category 2001 census
+141301000000110	Irish - ethnic category 2001 census
+1064041000000111	White Irish - ethnic category 2001 census
+141311000000112	Other White background - ethnic category 2001 census
+157281000000117	English - ethnic category 2001 census
+141431000000111	Scottish - ethnic category 2001 census
+141441000000119	Welsh - ethnic category 2001 census
+141461000000118	Cornish - ethnic category 2001 census
+141451000000116	Northern Irish - ethnic category 2001 census
+142691000000116	Ulster Scots - ethnic category 2001 census
+141661000000115	Cypriot (part not stated) - ethnic category 2001 census
+142701000000116	Greek - ethnic category 2001 census
+142711000000119	Greek Cypriot - ethnic category 2001 census
+156921000000110	Turkish - ethnic category 2001 census
+142721000000113	Turkish Cypriot - ethnic category 2001 census
+158481000000115	Italian - ethnic category 2001 census
+138171000000114	Irish Traveller - ethnic category 2001 census
+138181000000111	Traveller - ethnic category 2001 census
+138191000000113	Gypsy/Romany - ethnic category 2001 census
+138201000000110	Polish - ethnic category 2001 census
+937301000006110	Baltic States (Estonian or Latvian or Lithuanian) - ethnic category 2001 census
+937311000006113	Commonwealth of (Russian) Independent States - ethnic category 2001 census
+142741000000118	Kosovan - ethnic category 2001 census
+138231000000116	Albanian - ethnic category 2001 census
+142751000000115	Bosnian - ethnic category 2001 census
+142761000000117	Croatian - ethnic category 2001 census
+157991000000110	Serbian - ethnic category 2001 census
+937371000006116	Other republics which made up the former Yugoslavia - ethnic category 2001 census
+142781000000114	Mixed Irish and other White - ethnic category 2001 census
+937391000006115	Other White European or European unspecified or Mixed European - ethnic category 2001 census
+142791000000111	Other mixed White - ethnic category 2001 census
+937411000006115	Other White or White unspecified - ethnic category 2001 census
+141321000000118	White and Black Caribbean - ethnic category 2001 census
+141331000000116	White and Black African - ethnic category 2001 census
+141341000000113	White and Asian - ethnic category 2001 census
+141351000000111	Other Mixed background - ethnic category 2001 census
+141471000000113	Black and Asian - ethnic category 2001 census
+141481000000110	Black and Chinese - ethnic category 2001 census
+157291000000115	Black and White - ethnic category 2001 census
+141491000000112	Chinese and White - ethnic category 2001 census
+158361000000116	Asian and Chinese - ethnic category 2001 census
+937511000006119	Other Mixed or Mixed unspecified - ethnic category 2001 census
+157271000000119	Indian or British Indian - ethnic category 2001 census
+141361000000114	Pakistani or British Pakistani - ethnic category 2001 census
+937541000006115	Bangladeshi or British Bangladeshi - ethnic category 2001 census
+141381000000117	Other Asian background - ethnic category 2001 census
+141521000000110	Punjabi - ethnic category 2001 census
+141531000000112	Kashmiri - ethnic category 2001 census
+141541000000115	East African Asian - ethnic category 2001 census
+136081000000111	Sri Lankan - ethnic category 2001 census
+141551000000117	Tamil - ethnic category 2001 census
+157301000000116	Sinhalese - ethnic category 2001 census
+141571000000114	Caribbean Asian - ethnic category 2001 census
+141561000000119	British Asian - ethnic category 2001 census
+141511000000116	Mixed Asian - ethnic category 2001 census
+937651000006117	Other Asian or Asian unspecified - ethnic category 2001 census
+154401000000118	Caribbean - ethnic category 2001 census
+141391000000115	African - ethnic category 2001 census
+158351000000119	Other Black background - ethnic category 2001 census
+141591000000113	Somali - ethnic category 2001 census
+141601000000119	Nigerian - ethnic category 2001 census
+157311000000119	Black British - ethnic category 2001 census
+158371000000111	Mixed Black - ethnic category 2001 census
+937731000006115	Other Black or Black unspecified - ethnic category 2001 census
+141401000000117	Chinese - ethnic category 2001 census
+141411000000115	Other - ethnic category 2001 census
+141621000000111	Vietnamese - ethnic category 2001 census
+141631000000113	Japanese - ethnic category 2001 census
+141641000000116	Filipino - ethnic category 2001 census
+141651000000118	Malaysian - ethnic category 2001 census
+142881000000117	Buddhist - ethnic category 2001 census
+157351000000115	Hindu - ethnic category 2001 census
+138241000000113	Jewish - ethnic category 2001 census
+138281000000117	Muslim - ethnic category 2001 census
+142891000000115	Sikh - ethnic category 2001 census
+138251000000111	Arab - ethnic category 2001 census
+142811000000112	North African - ethnic category 2001 census
+937871000006114	Middle Eastern (excluding Israeli, Iranian and Arab) - ethnic category 2001 census
+142831000000116	Israeli - ethnic category 2001 census
+138261000000114	Iranian - ethnic category 2001 census
+142841000000113	Kurdish - ethnic category 2001 census
+142851000000111	Moroccan - ethnic category 2001 census
+142861000000114	Latin American - ethnic category 2001 census
+138271000000119	South and Central American - ethnic category 2001 census
+937941000006111	Multi-ethnic islands: Mauritian or Seychellois or Maldivian or St Helena - ethnic category 2001 census
+142901000000119	Any other group - ethnic category 2001 census
+141421000000114	Ethnic category not stated - 2001 census
+285925010	White
+459726019	White British
+459727011	White Irish
+459728018	White - ethnic group
+1780407014	White Scottish
+1780408016	Other white British ethnic group
+514611000006111	Black Caribbean
+30683015	Black African
+285931013	Black, other, non-mixed origin
+285932018	Black British
+405064011	Black Caribbean/W.I./Guyana
+285930014	Black Caribbean
+453109012	Black West Indian
+453110019	Black Guyana
+405065012	Black N African/Arab/Iranian
+411573013	Black North African
+411574019	Black Arab
+411575018	Black Iranian
+285943014	Black - other African country
+514651000006112	Black East African Asian/Indo-Caribbean
+411576017	Black East African Asian
+411577014	Black Indo-Caribbean
+285948017	Black Indian sub-continent
+285949013	Black - other Asian
+285950013	Black Black - other
+285951012	Black - other, mixed
+285952017	Other Black - Black/White orig
+285953010	Other Black - Black/Asian orig
+285954016	Indian
+285955015	Pakistani
+285956019	Bangladeshi
+56590016	Chinese
+285958018	Other ethnic non-mixed (NMO)
+285959014	Brit. ethnic minor. spec.(NMO)
+285960016	Brit. ethnic minor. unsp (NMO)
+405067016	Caribbean I./W.I./Guyana (NMO)
+411578016	Caribbean Island (NMO)
+411579012	West Indian (NMO)
+411580010	Guyana (NMO)
+405068014	N African Arab/Iranian (NMO)
+411581014	North African Arab (NMO)
+411582019	Iranian (NMO)
+285971015	Other African countries (NMO)
+405069018	E Afric Asian/Indo-Carib (NMO)
+411583012	East African Asian (NMO)
+411584018	Indo-Caribbean (NMO)
+285976013	Indian sub-continent (NMO)
+285977016	Other Asian (NMO)
+285978014	Irish (NMO)
+405070017	Greek/Greek Cypriot (NMO)
+411594011	Greek (NMO)
+411595012	Greek Cypriot (NMO)
+405071018	Turkish/Turkish Cypriot (NMO)
+411596013	Turkish (NMO)
+411597016	Turkish Cypriot (NMO)
+285987017	Other European (NMO)
+285988010	Other ethnic NEC (NMO)
+285989019	Other ethnic, mixed origin
+285990011	Other ethnic, Black/White orig
+285991010	Other ethnic, Asian/White orig
+285992015	Other ethnic, mixed white orig
+285993013	Other ethnic, other mixed orig
+460153018	Black Caribbean and White
+460154012	Black African and White
+456650013	Vietnamese
+456651012	Refusal by patient to provide information about ethnic group
+456652017	Ethnic group not recorded
+459782019	Other black ethnic group
+459784018	Other Asian ethnic group
+459786016	Irish traveller
+1968051000006116	White: English or Welsh or Scottish or Northern Irish or British - England and Wales ethnic category 2011 census
+2484671000000118	White: Irish - England and Wales ethnic category 2011 census
+1968071000006114	White: Gypsy or Irish Traveller - England and Wales ethnic category 2011 census
+1968081000006112	White: any other White background - England and Wales ethnic category 2011 census
+1968091000006110	Mixed multiple ethnic groups: White and Black Caribbean - England and Wales ethnic category 2011 census
+1968101000006116	Mixed multiple ethnic groups: White and Black African - England and Wales ethnic category 2011 census
+1968111000006118	Mixed multiple ethnic groups: White and Asian - England and Wales ethnic category 2011 census
+1968121000006114	Mixed multiple ethnic groups: any other Mixed or multiple ethnic background - England and Wales ethnic category 2011 census
+1968131000006112	Asian or Asian British: Indian - England and Wales ethnic category 2011 census
+1968141000006119	Asian or Asian British: Pakistani - England and Wales ethnic category 2011 census
+1968151000006117	Asian or Asian British: Bangladeshi - England and Wales ethnic category 2011 census
+1968161000006115	Asian or Asian British: Chinese - England and Wales ethnic category 2011 census
+1968171000006110	Asian or Asian British: any other Asian background - England and Wales ethnic category 2011 census
+1968181000006113	Black or African or Caribbean or Black British: African - England and Wales ethnic category 2011 census
+1968191000006111	Black or African or Caribbean or Black British: Caribbean - England and Wales ethnic category 2011 census
+1968201000006114	Black or African or Caribbean or Black British: other Black or African or Caribbean background - England and Wales ethnic category 2011 census
+1968211000006112	Other ethnic group: Arab - England and Wales ethnic category 2011 census
+1968221000006116	Other ethnic group: any other ethnic group - England and Wales ethnic category 2011 census
+286006015	New Zealand ethnic groups
+2486161000000112	White - Northern Ireland ethnic category 2011 census
+286007012	New Zealand European
+1968251000006113	Irish Traveller - Northern Ireland ethnic category 2011 census
+286008019	Pakeha
+286009010	Other European in New Zealand
+1968261000006110	Mixed multiple ethnic groups: White and Black Caribbean - Northern Ireland ethnic category 2011 census
+286012013	New Zealand Maori
+1968271000006115	Mixed multiple ethnic groups: White and Black African - Northern Ireland ethnic category 2011 census
+507015012	Samoan
+1968281000006117	Mixed multiple ethnic groups: White and Asian - Northern Ireland ethnic category 2011 census
+286013015	Cook Island Maori
+1968291000006119	Mixed multiple ethnic groups: any other Mixed or multiple ethnic background - Northern Ireland ethnic category 2011 census
+504723011	Tongan
+1968301000006118	Asian or Asian British: Indian - Northern Ireland ethnic category 2011 census
+286014014	Niuean
+1968311000006115	Asian or Asian British: Pakistani - Northern Ireland ethnic category 2011 census
+286015010	Tokelauan
+1968321000006111	Asian or Asian British: Bangladeshi - Northern Ireland ethnic category 2011 census
+501416013	Fijian
+1968331000006114	Asian or Asian British: Chinese - Northern Ireland ethnic category 2011 census
+286017019	Other Pacific ethnic group
+1968341000006116	Asian or Asian British: any other Asian background - Northern Ireland ethnic category 2011 census
+286018012	South East Asian
+1968351000006119	Black or African or Caribbean or Black British: African - Northern Ireland ethnic category 2011 census
+550541000006110	Chinese
+1968361000006117	Black or African or Caribbean or Black British: Caribbean - Northern Ireland ethnic category 2011 census
+781081000006113	Indian
+1968371000006112	Black or African or Caribbean or Black British: other Black or African or Caribbean background - Northern Ireland ethnic category 2011 census
+286020010	Asian - ethnic group
+1968381000006110	Other ethnic group: Arab - Northern Ireland ethnic category 2011 census
+1968391000006113	Other ethnic group: any other ethnic group - Northern Ireland ethnic category 2011 census
+286021014	Other New Zealand ethnic group
+286022019	New Zealand ethnic group NOS
+850671000006119	Gypsies
+2487281000000112	White: Scottish - Scotland ethnic category 2011 census
+2487321000000116	White: other British - Scotland ethnic category 2011 census
+2487361000000112	White: Irish - Scotland ethnic category 2011 census
+1968441000006112	White: Gypsy or Irish Traveller - Scotland ethnic category 2011 census
+2487481000000113	White: Polish - Scotland ethnic category 2011 census
+1968461000006111	White: any other White ethnic group - Scotland ethnic category 2011 census
+1968471000006116	Mixed or multiple ethnic groups: any Mixed or multiple ethnic group - Scotland ethnic category 2011 census
+1968481000006118	Asian or Asian Scottish or Asian British: Pakistani, Pakistani Scottish or Pakistani British - Scotland ethnic category 2011 census
+1968491000006115	Asian or Asian Scottish or Asian British: Indian, Indian Scottish or Indian British - Scotland ethnic category 2011 census
+1968501000006111	Asian or Asian Scottish or Asian British: Bangladeshi, Bangladeshi Scottish or Bangladeshi British - Scotland ethnic category 2011 census
+1968511000006114	Asian or Asian Scottish or Asian British: Chinese - Scotland ethnic category 2011 census
+1968521000006118	Asian or Asian Scottish or Asian British: any other Asian group - Scotland ethnic category 2011 census
+1968531000006115	African: African, African Scottish or African British - Scotland ethnic category 2011 census
+1968541000006113	African: any other African - Scotland ethnic category 2011 census
+1968551000006110	Caribbean or Black: Caribbean, Caribbean Scottish or Caribbean British - Scotland ethnic category 2011 census
+1968561000006112	Caribbean or Black: Black, Black Scottish or Black British - Scotland ethnic category 2011 census
+1968571000006117	Caribbean or Black: any other Black or Caribbean group - Scotland ethnic category 2011 census
+1968581000006119	Other ethnic group: Arab, Arab Scottish or Arab British - Scotland ethnic category 2011 census
+1968591000006116	Other ethnic group: any other ethnic group - Scotland ethnic category 2011 census
+523591000000116	Yemeni
+1158211000000111	Romanian
+1158301000000115	Bulgarian
+1160331000000119	Czech
+1551471000000116	Slovak
+133078012	Portuguese
+1572831000000110	Nepali
+2645811000000115	Roma ethnic group
+2615691000000115	Bulgarian Roma
+2615461000000111	Czech Roma
+2615571000000115	Polish Roma
+2615611000000112	Romanian Roma
+2615361000000115	Slovak Roma
+2615531000000117	Hungarian Roma
+1564391000006113	British
+1573191000006117	Brazilian
+1564491000006115	Central African
+1564921000006112	Indian
+1564961000006118	Irish
+1565211000006111	Malaysian
+1565441000006111	Pakistani
+1573201000006119	Portuguese
+1565711000006118	South African
+459730016	Black - ethnic group
+459731017	Black
+459729014	Mixed ethnic census group

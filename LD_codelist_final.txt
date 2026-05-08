@@ -1,0 +1,559 @@
+MedCodeID	Description
+3505252012	Alpha-thalassemia intellectual disability syndrome linked to chromosome 16
+2730191000000119	Profound intellectual development disorder with impairment of behaviour
+2730211000000115	Severe intellectual development disorder without significant impairment of behaviour
+2740341000000113	Severe mental retardation without significant impairment of behaviour
+2730231000000111	Severe intellectual development disorder with significant impairment of behaviour
+2730271000000113	Severe intellectual development disorder with impairment of behaviour
+2730291000000112	Moderate intellectual development disorder without significant impairment of behaviour
+2730311000000113	Moderate intellectual development disorder with significant impairment of behaviour
+2730351000000112	Moderate intellectual development disorder with minimal impairment of behaviour
+2730371000000115	Moderate intellectual development disorder with impairment of behaviour
+2730391000000116	Mild intellectual development disorder without significant impairment of behaviour
+2740421000000114	Mild mental retardation without significant impairment of behaviour
+2730411000000116	Mild intellectual development disorder with significant impairment of behaviour
+2740461000000118	Mild intellectual development disorder with impairment of behaviour
+2740451000000116	Mild mental retardation with impairment of behaviour
+2740521000000110	Intellectual development disorder with significant impairment of behaviour
+2740551000000117	Intellectual development disorder with minimal impairment of behaviour
+2740581000000111	Intellectual development disorder with impairment of behaviour
+11998101000006118	Intellectual developmental disorder
+12000811000006118	Grubben, De Cock, Borghgraef syndrome
+12007891000006110	Wiedemann Steiner syndrome
+12009301000006116	Hypotonia, speech impairment, severe cognitive delay syndrome
+12009521000006116	Intellectual disability, alacrima, achalasia syndrome
+12009551000006113	Intellectual disability, spasticity, ectrodactyly syndrome
+12009571000006115	Intellectual disability, brachydactyly, Pierre Robin syndrome
+12009911000006119	Macrocephaly and developmental delay syndrome
+12010191000006115	Malan overgrowth syndrome
+12010231000006113	Agenesis of corpus callosum and abnormal genitalia syndrome
+12022541000006113	Intellectual disability Birk-Barel type
+12027451000006111	SCN8A-related epilepsy with encephalopathy
+12027461000006113	SCN8A encephalopathy
+12047711000006118	Nijmegen breakage syndrome-like disorder
+12077271000006118	PPP2R5D-related intellectual disability
+12178711000006112	Hyperphosphatasemia with intellectual disability
+12321891000006112	Intellectual disability, congenital heart disease, blepharophimosis, blepharoptosis and hypoplastic teeth
+12703781000006112	Mild mental retardation (I.Q. 50-70)
+12703791000006110	Moderate mental retardation (I.Q. 35-49)
+12703921000006110	Profound mental retardation (I.Q. below 20)
+12703941000006115	Severe mental retardation (I.Q. 20-34)
+13491161000006116	10q22.3q23.3 microdeletion syndrome
+13492091000006117	Microcephalic primordial dwarfism Alazami type
+13492121000006118	Monosomy 13q14 syndrome
+13492131000006115	Deletion 13q14
+13492711000006113	Ring chromosome 12 syndrome
+13493791000006114	Progressive encephalopathy with edema, hypsarrhythmia, and optic atrophy-like syndrome
+13494421000006116	3q27.3 microdeletion syndrome
+13494971000006112	Intellectual disability, seizures, hypotonia, ophthalmologic, skeletal anomalies syndrome
+13497191000006119	Autosomal recessive intellectual disability, motor dysfunction, multiple joint contracture syndrome
+13497321000006119	Kagami Ogata syndrome
+13497341000006114	49,XXXYY syndrome
+13498421000006112	Monosomy 9p
+13501631000006113	Polymicrogyria with optic nerve hypoplasia
+13503121000006119	Developmental and speech delay due to SOX5 deficiency
+13510661000006110	White Sutton syndrome
+13520601000006115	Cyclin-dependent kinase-like 5 deficiency
+13521831000006119	CK syndrome
+13521841000006112	X-linked intellectual disability, microcephaly, cortical malformation, thin habitus syndrome
+13522491000006113	Autosomal recessive frontotemporal pachygyria
+13522641000006119	Severe feeding difficulties, failure to thrive, microcephaly due to ASXL transcriptional regulator 3 deficiency syndrome
+13522651000006117	Bainbridge Roppers syndrome
+13522691000006111	Intellectual disability with strabismus syndrome
+13523971000006111	Autosomal recessive cerebellar ataxia, epilepsy, intellectual disability syndrome due to TUD deficiency
+13524851000006112	Intellectual disability, craniofacial dysmorphism, cryptorchidism syndrome
+13525931000006114	Distal Xq28 microduplication syndrome
+13530051000006113	AHDC1-related intellectual disability, obstructive sleep apnea, mild dysmorphism syndrome
+13530061000006110	Xia Gibbs syndrome
+13621171000006117	Distal trisomy 18q
+13622001000006116	Severe intellectual disability, progressive spastic diplegia syndrome
+13622051000006117	Intellectual disability, facial dysmorphism syndrome due to SET domain containing 5 haploinsufficiency
+13622301000006119	Intellectual disability, coarse face, macrocephaly, cerebellar hypotrophy syndrome
+13622561000006113	Congenital muscular dystrophy with intellectual disability and severe epilepsy
+13622571000006118	Congenital disorder fo glycosylation type 1u
+13624181000006116	Infantile spasms, psychomotor retardation, progressive brain atrophy, basal ganglia disease syndrome
+13627911000006119	Congenital muscular dystrophy with intellectual disability
+13632231000006117	White matter hypoplasia, corpus callosum agenesis, intellectual disability syndrome
+13662101000006111	Developmental delay, facial dysmorphism syndrome due to MED13L deficiency
+13697811000006116	Significant intellectual disability
+13784441000006119	Learning disability
+13904831000006116	Alopecia, epilepsy, intellectual disability syndrome Moynahan type
+13939301000006114	MASA syndrome
+14072761000006111	Hennekam syndrome
+14452321000006112	Partial deletion of short arm of chromosome 5
+14512561000006111	Trisomy Xq28
+2730431000000112	Mild intellectual development disorder with minimal impairment of behaviour
+7788761000006111	19q13.11 microdeletion syndrome
+2771701000006114	4p partial monosomy syndrome
+3640931000006110	5p partial monosomy syndrome
+7774181000006117	Achalasia microcephaly syndrome
+7829441000006119	Agenesis of corpus callosum, intellectual disability, coloboma, micrognathia syndrome
+7558081000006114	Allan-Herndon-Dudley syndrome
+7810331000006116	Alport syndrome, intellectual disability, midface hypoplasia, elliptocytosis syndrome
+3750051000006112	Angelman syndrome
+7803961000006117	Aniridia and intellectual disability syndrome
+7804931000006111	Autosomal recessive limb girdle muscular dystrophy type 2K
+2589171000006110	Bardet-Biedl syndrome
+7781471000006115	BSG syndrome
+3790971000006114	Cerebro-oculorenal dystrophy
+7806401000006115	Cerebro-facio-thoracic dysplasia
+7558801000006110	Chromosome 2q37 deletion syndrome
+7791221000006119	Chromosome Xp11.3 microdeletion syndrome
+7792771000006118	Chromosome Xq28 trisomy syndrome
+2835541000006116	Complete trisomy 13 syndrome
+3161031000006112	Complete trisomy 21 syndrome
+3334491000006116	Complete trisomy 18 syndrome
+7807611000006117	Cooper Jabs syndrome
+2782761000006112	Cross syndrome
+3462421000006114	Cutis laxa-corneal clouding-oligophrenia syndrome
+7811761000006116	Deafness and intellectual disability Martin Probst type syndrome
+3161041000006119	Down syndrome
+3161061000006115	Downs syndrome
+7791131000006110	DOORS syndrome
+7791151000006115	DOOR syndrome
+7842701000006118	Duplication/inversion 15q11
+3334501000006112	Edwards syndrome
+7952741000006112	Epilepsy, microcephaly, skeletal dysplasia syndrome
+7952761000006111	Epilepsy telangiectasia syndrome
+7842741000006116	Faciocardiorenal syndrome
+7957681000006110	Facial dysmorphism, macrocephaly, myopia, Dandy-Walker malformation syndrome
+7809711000006116	Filippi syndrome
+7809781000006111	Fountain syndrome
+7750931000006111	FRAXE intellectual disability syndrome
+7874821000006113	Intellectual disability Buenos Aires type
+7842691000006118	Isodicentric chromosome 15 syndrome
+7755141000006110	L1 syndrome
+5031301000006110	Laurence-Moon syndrome
+3790911000006117	Lowe syndrome
+7832001000006117	Male hypergonadotropic hypogonadism, intellectual disability, skeletal anomaly syndrome
+3910901000006110	Mild mental handicap
+3910951000006114	Mild learning disability
+7785901000006115	Microcephalus with brachydactyly and kyphoscoliosis syndrome
+7958391000006116	Microcephalus, glomerulonephritis, marfanoid habitus syndrome
+3493641000006112	Moderate mental handicap
+3493681000006118	Moderate learning disability
+3562141000006117	Mucopolysaccharidosis type I-H
+7519841000006110	Ohdo syndrome, Maat-Kievit-Brunner type
+7519871000006119	Ohdo syndrome, Say-Barber-Biesecker-Young-Simpson type
+7810891000006112	Postaxial polydactyly and intellectual disability syndrome
+7775921000006119	Oro-facial digital syndrome type 9
+7560021000006117	Partington syndrome
+7743651000006117	Perniola Krajewska Carnevale syndrome
+7782211000006118	Pettigrew syndrome
+3003301000006113	Profound mental handicap
+3003361000006114	Profound learning disability
+7881921000006114	Primrose syndrome
+7953441000006114	Pseudoprogeria syndrome
+3616531000006110	Rett's disorder
+3616591000006114	Retts syndrome
+7525391000006116	Renpenning syndrome
+7850381000006114	Retinitis pigmentosa, intellectual disability, deafness, hypogenitalism syndrome
+3155151000006112	Severe learning disability
+3155171000006119	Severe mental handicap
+7813691000006118	Seizure, sensorineural deafness, ataxia, intellectual disability, electrolyte imbalance syndrome
+7781071000006113	Shprintzen Goldberg craniosynostosis syndrome
+7781091000006114	Shprintzen Goldberg syndrome
+8337561000006119	Significant learning disability
+8337581000006112	Significant developmental disability
+7832211000006114	Skeletal dysplasia with intellectual disability syndrome
+7560111000006112	Snyder-Robinson syndrome
+7777561000006111	Spondyloepiphyseal dysplasia, craniosynostosis, cleft palate, cataract and intellectual disability syndrome
+7828621000006116	Spastic paraplegia, intellectual disability, palmoplantar hyperkeratosis syndrome
+7782551000006115	Syndromic X-linked intellectual disability type 7
+3161051000006117	T21 - Trisomy 21
+7865911000006117	Temple Baraitser syndrome
+4830941000006112	Trisomy 21- meiotic nondisjunction
+7792761000006113	Trisomy Xq28 syndrome
+7881411000006110	Weaver Williams syndrome
+7769521000006118	Wolf Hirschhorn syndrome
+7519861000006114	X-linked Ohdo syndrome
+7758091000006113	X-linked epilepsy with learning disability and behavior disorder syndrome
+7780351000006110	X-linked intellectual disability Schimke type
+7782161000006110	X-linked intellectual disability with cerebellar hypoplasia syndrome
+7791271000006118	X-linked intellectual disability Cabezas type
+2548475019	On learning disability register
+1234352010	Lowe disease
+131704013	Oculocerebrorenal syndrome
+1234349019	Oculocerebrorenal dystrophy
+378221016	Dysostosis multiplex
+798681000006113	Gargoylism
+829441000006116	Hurler's syndrome
+108539019	Lipochondrodystrophy
+108540017	Gargoylism
+108541018	Hurler's syndrome
+151009017	Mental retardation
+507246016	Mild mental retardation, IQ in range 50-70
+667621000006119	Feeble-minded
+215821000000119	Moron
+882771000006119	Mild mental retardation
+9881000006115	Other specified mental retardation
+700071000006118	Moderate mental retardation, IQ in range 35-49
+785941000006115	Imbecile
+882781000006116	Moderate mental retardation
+146051000006113	Severe mental retardation, IQ in range 20-34
+882791000006118	Severe mental retardation
+201751000006110	Profound mental retardation with IQ less than 20
+787151000006113	Idiocy
+295662012	Other specified mental retardation NOS
+295661017	Other specified mental retardation
+295664013	Intellectual disability
+1694831000006112	Pitt-Hopkins syndrome
+1840501000006110	Special education needs - moderate learning difficulties
+17479015	Coffin-Siris syndrome
+398231000006111	[X]Mental retardation
+398381000006119	[X]Mild mental retardation
+386751000006111	[X]Feeble-mindedness
+398411000006116	[X]Mild mental subnormality
+398661000006116	[X]Mld mental retard with statement no or min impairm behav
+398651000006118	[X]Mld mental retard sig impairment behav req attent/treatmt
+296557014	[X]Mild mental retardation, other impairments of behaviour
+398391000006116	Mild intellectual disability
+398811000006118	Moderate intellectual disability
+398821000006114	[X]Moderate mental subnormality
+398771000006118	[X]Mod mental retard with statement no or min impairm behav
+398761000006113	[X]Mod mental retard sig impairment behav req attent/treatmt
+296565012	[X]Mod retard oth behav impair
+398781000006115	[X]Mod mental retardation without mention impairment behav
+426591000006111	Severe intellectual disability
+426611000006117	[X]Severe mental subnormality
+426531000006112	[X]Sev mental retard with statement no or min impairm behav
+426521000006114	[X]Sev mental retard sig impairment behav req attent/treatmt
+296574014	[X]Severe mental retardation, other impairments of behaviour
+426541000006119	[X]Sev mental retardation without mention impairment behav
+423501000006112	Profound intellectual disability
+423521000006119	[X]Profound mental subnormality
+423491000006116	[X]Profound ment retrd wth statement no or min impairm behav
+423481000006119	[X]Profound ment retard sig impairmnt behav req attent/treat
+423511000006110	[X]Profound mental retardation, other impairments of behavr
+423361000006118	[X]Prfnd mental retardation without mention impairment behav
+296586012	[X]Other mental retardation
+404861000006115	[X]Oth mental retard with statement no or min impairm behav
+404851000006117	[X]Oth mental retard sig impairment behav req attent/treatmt
+296592018	[X]Other mental retardation, other impairments of behaviour
+411791000006118	[X]Other mental retardation without mention impairment behav
+401902015	[X]Unspecified mental retardation
+398201000006115	[X]Mental deficiency NOS
+398251000006116	[X]Mental subnormality NOS
+430061000006113	[X]Unsp mental retard with statement no or min impairm behav
+430081000006115	[X]Unsp mentl retard sig impairment behav req attent/treatmt
+431231000006115	[X]Unspecified mental retardatn, other impairments of behav
+430071000006118	[X]Unsp mental retardation without mention impairment behav
+1129811000000119	Moderate learning disability
+1129781000000117	Severe learning disability
+1550041000000110	Mild learning disability
+1550051000000113	Profound learning disability
+395051000006119	[X]Learn acquisition disab NOS
+424971000006111	Rett syndrome
+377071011	Gillespie syndrome
+110901011	Acrodysostosis
+893481000006117	Down's syndrome
+628281000006114	Down's syndrome
+68472012	Mongolism
+222121000000113	Trisomy 21
+88351000006114	Trisomy 21, meiotic nondisjunction
+88371000006116	Trisomy 21 - mitotic nondisjunction mosaicism
+88361000006111	Trisomy 21, mitotic nondisjunction
+88381000006118	Trisomy 21, translocation
+378494019	Partial trisomy 21 in Down's syndrome
+378493013	Down's syndrome NOS
+1224878018	Trisomy 21 NOS
+239991000006111	Patau's syndrome
+88271000006113	Trisomy 13, translocation
+378500015	Partial trisomy 13 in Patau's syndrome
+378499012	Patau's syndrome NOS
+1224880012	Trisomy 13 NOS
+636711000006113	Edward's syndrome - trisomy 18
+378496017	Edward's syndrome NOS
+1224879014	Trisomy 18 NOS
+600811000006111	Cri-du-chat syndrome
+1233229018	Deletion of short arm of chromosome 5
+1221474011	Deletion of short arm of chromosome 4
+53891000006113	Wolff - Hirschorn syndrome
+1780502018	Smith-Magenis syndrome
+2114791000000110	Kleefstra syndrome
+557191000000119	Mowat-Wilson syndrome
+2296351000000113	MECP2 duplication syndrome
+212921000006112	Prader-Willi Syndrome
+148214012	Prader-Willi syndrome
+10374011	Laurence-Moon-Biedl syndrome
+1231577014	Biedl-Bardet syndrome
+25776014	Coffin-Lowry syndrome
+94131019	Cohen syndrome
+63898012	Amsterdam dwarf
+63896011	Cornelia de Lange syndrome
+1229639017	Bruck-de Lange syndrome
+1229637015	Degenerative amsterodamensis typus
+96285014	Seckel syndrome
+1224941015	Dubowitz syndrome
+36300015	Borjeson-Forssman-Lehmann syndrome
+212911000006116	Prader - Willi syndrome
+968201000006114	Mental retardation, congenital heart disease blepharophimosis blepharoptosis hypoplastic teeth
+2478440016	Ohdo blepharophimosis syndrome
+302051000000118	Lujan-Fryns syndrome
+79051000006114	Ullrich - Feichtiger syndrome, chimaera
+127639017	Happy puppet syndrome
+127638013	Angelman syndrome
+1234038018	Angelman's syndrome
+1705901000006118	Angelman syndrome
+264621015	Mental handicap problem
+2435151000000112	Intellectual development disorder of unknown aetiology
+733951000006111	Intelligence quotient low
+251223010	Learning difficulties
+751221000000117	Examination of learning disabled patient
+1158111000000115	Preferred place of care - learning disability unit
+621631000000114	Referral to learning disabilities psychiatrist
+2474676018	Discharge from learning disability team
+2474675019	Referral to learning disability team
+1158321000000112	Preferred place of death: learning disability unit
+189601000000111	Learning disabilities administration status
+2474708013	Learning disabilities health action plan declined
+189611000000113	Learning disabilities health action plan offered
+2474709017	Learning disabilities health action plan reviewed
+2474674015	Learning disabilities health assessment
+2534201018	Completion of learning disabilities health action plan
+302211000000112	Learning disabilities annual health assessment
+1142901000000119	Learning disabilities annual health assessment declined
+1177021000000114	Learning disabilities annual health check declined
+1741521000006113	Did not attend learning disabilities annual health assessment
+1177051000000116	Did not attend learning disabilities annual health check
+1175631000000111	Exception reporting - learning disability quality indicators
+1741551000006116	Excepted from learning disability quality indicators - informed dissent
+1741561000006119	Excepted from learning disability quality indicators - patient unsuitable
+1162851000000116	Learning disability annual health check invitation
+1162891000000112	Learning disability annual health check verbal invitation
+1162931000000119	Learning disability annual health check telephone invitation
+1164251000000114	Learning disability annual health check letter invitation
+1755011000006114	Learning disability annual health check invitation first letter
+1755021000006118	Learning disability annual health check invitation second letter
+1755031000006115	Learning disability annual health check invitation third letter
+306561000000113	Seen in learning disabilities clinic
+2249771000000115	Under care of community learning disability team
+2403181000000114	Seen by learning disability team
+600791000006112	Cretinism
+415431010	Goitrous cretin
+329968011	Cretinism
+502891013	Congenital iodine deficiency syndrome
+583301000006119	Congenital iodine-deficiency syndrome, neurological type
+583291000006115	Congenital iodine-deficiency syndrome, myxoedematous type
+1233939016	Cerebral gigantism
+1233940019	Sotos syndrome
+623971000006112	Disorder of glycoprotein metabolism, unspecified
+97154016	Niemann-Pick disease
+398888012	Disorder of purine and pyrimidine metabolism
+747231000006115	Lesch - Nyhan syndrome
+787441000006118	Hypoxanthine-guanine-phosphoribosyltransferase deficiency
+223441000000119	Lesch - Nyhan syndrome
+18114013	Lesch-Nyhan syndrome
+293559017	Other disorder of purine or pyrimidine metabolism NOS
+19694018	Mucopolysaccharidosis
+696681000006115	Mucopolysaccharidosis, type 1
+696691000006117	Mucopolysaccharidosis type II
+696701000006117	Mucopolysaccharidosis type III
+696711000006119	Mucopolysaccharidosis type IV
+696721000006110	Mucopolysaccharidosis, type VI
+623961000006117	Disorder of glucosaminoglycan metabolism, unspecified
+293603019	Mucopolysaccharidosis NOS
+624501000006112	Disorder of glycoprotein metabolism
+610871000006117	Defects in post-translational modif'n of lysosomal enzymes
+616061000006115	DiGeorge syndrome
+119579013	Disintegrative psychosis
+119577010	Heller's syndrome
+294938012	Active disintegrative psychoses
+294939016	Residual disintegrative psychoses
+294941015	Disintegrative psychosis NOS
+151009017	Mental retardation
+413177014	Educationally subnormal
+1887331000006119	Specific learning disability
+296657015	Developmental disorder of scholastic skill
+395061000006117	Learning disability
+395071000006112	[X]Learning disorder NOS
+398241000006118	[X]Mental retardation with autistic features
+401910019	[X]Other childhood disintegrative disorder
+376631000006115	[X]Dementia infantalis
+377461000006113	[X]Disintegrative psychosis
+388761000006114	[X]Heller's syndrome
+417681000006116	[X]Overactive disorder assoc mental retard/stereotype movts
+296678017	[X]Other pervasive developmental disorders
+296679013	[X]Pervasive developmental disorder, unspecified
+187765019	Amaurotic familial idiocy
+107661000006110	Tay-Sach's disease
+40055016	Sandhoff disease
+296991018	Cerebral degeneration in Niemann-Pick disease
+296995010	Cerebral degeneration in mucopolysaccharidoses
+345138018	Aicardi Goutieres syndrome
+345281011	Lennox-Gastaut syndrome
+53817017	Craniorachischisis
+5179014	Iniencephaly
+4159010	Microcephalus
+312877018	Microcephalus NOS
+312878011	Reduction deformities of brain
+51767013	Arhinencephaly
+51766016	Holoprosencephaly
+1234503010	Aicardi syndrome
+312902012	Other specified reduction deformities of brain
+312905014	Other reduction deformity of brain NOS
+400767012	Reduction deformities of brain NOS
+400910012	Acrocephalosyndactyly
+400911011	Apert's syndrome
+314772015	Acrocephalosyndactyly (Apert)
+314773013	Acrocephalosyndactyly type V
+628281000006114	Down's syndrome
+68472012	Mongolism
+222121000000113	Trisomy 21
+88391000006115	Trisomy 22
+315350012	Trisomy 13, meiotic nondisjunction
+88261000006118	Trisomy 13 - mitotic nondisjunction mosaicism
+88251000006115	Trisomy 13, mitotic nondisjunction
+88291000006114	Trisomy 18, meiotic nondisjunction
+88311000006113	Trisomy 18 - mitotic nondisjunction mosaicism
+88301000006110	Trisomy 18, mitotic nondisjunction
+88321000006117	Trisomy 18, translocation
+378497014	Partial trisomy 18 in Edward's syndrome
+315360015	Antimongolism syndrome
+612441000006114	Deletion of long arm of chromosome 21
+315362011	Deletion of long arm of chromosome 13
+405346013	Deletion of long arm of chromosome 18
+405348014	18p- syndrome
+2108161000000114	18q deletion syndrome
+405349018	Deletion of short arm of chromosome 18
+405347016	18q- syndrome
+600251000000118	Jacobsen syndrome
+55063010	Greig cephalopolysyndactyly syndrome
+1798581000000119	Chromosome 22q11 deletion syndrome
+2107961000000111	3p deletion syndrome
+1798621000000119	Chromosome 4q deletion syndrome
+68519010	Langer-Giedion syndrome
+137830014	Shprintzen syndrome
+1234786015	Velocardiofacial syndrome
+315385012	Monosomies and deletions from the autosomes NOS
+60541000006119	Whole chromosome trisomy syndromes
+315389018	Trisomy 6
+315390010	Trisomy 7
+315391014	Trisomy 8
+315392019	Trisomy 9
+2108171000000119	Trisomy 9 mosaic syndrome
+315393012	Trisomy 10
+315394018	Trisomy 11
+315395017	Trisomy 12
+315396016	Other trisomy C syndromes
+315397013	Trisomy 22
+315398015	Whole chromosome trisomy meiotic nondisjunction
+315399011	Whole chromosome trisomy, mosaicism
+315401017	Other specified whole chromosome trisomy syndrome
+315402012	Whole chromosome trisomy syndrome NOS
+315403019	Partial trisomy syndromes
+315404013	Major partial trisomy
+315405014	Minor partial trisomy
+121311016	10q partial trisomy syndrome
+81676016	Trisomy 4p syndrome
+128696013	Trisomy 9p syndrome
+116814019	15q partial trisomy syndrome
+315406010	Partial trisomy syndrome NOS
+315407018	Trisomies of autosomes NEC
+500490013	Triploidy
+502310015	Polyploidy
+315413010	Trisomy and partial trisomy of autosome
+315486012	Fragile X chromosome
+2090010	Fragile X syndrome
+12877016	Tuberous sclerosis
+33473011	Sturge-Weber syndrome
+1232445010	William syndrome
+35440018	Cockayne syndrome
+137341000006114	Smith - Lemli - Opitz syndrome
+25344018	Aarskog syndrome
+158401000006118	Rubenstein - Tayi syndrome
+76004014	Rubinstein-Taybi syndrome
+698811000006110	Menkes syndrome
+754291000006111	Kinky hair syndrome
+1235347013	Zellweger's syndrome
+126200014	Johanson-Blizzard syndrome
+571541000006116	Cockayne's syndrome
+315655013	[X]Other reduction deformities of brain
+315656014	[X]Other specified congenital malformations of brain
+405381000006115	[X]Oth specif trisomies & partial trisomies of autosomes
+1222495016	[D]Global retardation
+342177013	Intellectual functioning disability
+1821361000006110	Intellectual functioning disability
+4538731000006118	LD - Learning difficulties
+5941451000006113	Under care of psychiatrist for mental handicap
+5954321000006111	Referral to psychiatrist for mental handicap
+5943911000006116	Seen by psychiatrist for mental handicap
+5956451000006115	Discharge by psychiatrist
+460622019	[V]Problems with learning
+295633011	Specific learning difficulty
+12702211000006116	Specific learning difficulty
+133891000006115	Disorder of speech and language development
+401827011	Developmental aphasia
+295642016	Speech or language developmental disorder NOS
+701121000006111	Mixed disorder of psychological development
+377921000006114	[X]Disorders of psychological development
+427311000006114	[X]Specific speech articulation disorder
+384371000006112	Expressive language disorder
+401905018	Receptive language disorder
+401906017	[X]Other developmental disorders of speech and language
+376891000006117	[X]Developmental disorder of speech and language unspecified
+296643017	[X]Specific developmental disorders of scholastic skills
+398591000006113	Mixed disorder of scholastic skills
+401909012	[X]Other developmental disorders of scholastic skills
+296683013	Disorder of psychological development
+315359013	Monosomies and deletions from the autosomes
+315361016	Other deletions of part of a chromosome
+315369019	Other deletion of part of a chromosome NOS
+315371019	Deletions with other complex rearrangements
+405159010	Whole chromosome monosomy, mosaicism
+315377015	Monosomy 21, mosaicism
+315378013	Whole chromosome monosomy, mosaicism NOS
+315383017	Other deletions from the autosomes
+315474014	Mosaic including XXXXY
+315493011	Deletion of part of autosome
+315799014	[X]Other deletions of part of a chromosome
+315800013	[X]Other deletions from the autosomes
+362161000006110	Acquired epileptic aphasia
+378507017	Autosomal deletion - mosaicism
+893501000006110	Fragile X syndrome
+940371000006118	Fragile X syndrome
+2508311000006110	FRAXA - Fragile X syndrome
+5340181000006114	FRAXA
+5340191000006112	FRAXE
+104922018	Weaver syndrome
+1947971000006116	Developmental receptive language disorder
+455888019	Floating-Harbor syndrome
+2159902018	Suspected Downs syndrome
+301521000000111	[X]Cocktail party syndrome
+7375381000006117	Chromosome 3p deletion syndrome
+1786421000006111	9p partial trisomy syndrome
+1786411000006115	4p partial trisomy syndrome
+400957013	Chromosome replaced with ring or dicentric
+5517471000006110	Whole chromosome monosomy - mitotic nondisjunction mosaicism
+222131000000110	Klinefelter's syndrome, XXXY
+222141000000118	Klinefelter's syndrome, XXXXY
+2567771000006116	11q partial monosomy syndrome
+1494665012	Pallister-Killian syndrome
+1235773018	Neurofibromatosis type 1
+63811000006114	Von Recklinghausen's disease
+676511000006115	Neurofibromatosis - Von Recklinghausen's disease
+881231000006117	Neurofibromatosis
+4009971000006118	Neurofibromatosis 1
+12204941000006113	NF1 - Neurofibromatosis type 1
+1232670018	X-linked adrenoleucodystrophy
+1825141000006111	Adrenoleucodystrophy
+3563051000006112	Adrenoleukodystrophy
+3563061000006114	Adrenomyeloneuropathy
+3563111000006110	ALD - adrenoleukodystrophy
+253231000006116	Otohara syndrome
+539561000006115	Catel-Schwartz-Jampel syndrome
+682861000006114	Schwartz-Jampel syndrome
+3831011000006118	Alexander's disease
+3831031000006112	Alexander disease
+315143015	Craniodiaphyseal dysplasia
+49116010	Thanatophoric dysplasia
+1226349010	Thanatophoric dwarfism
+1800151000000118	Marden Walker syndrome
+315571015	Fetal alcohol syndrome
+669211000006118	Fetal alcohol syndrome
+4831751000006117	Foetal alcohol syndrome
+2665621000006114	Lesch-Nyhan disease
+2665631000006112	Hypoxanthine-guanine phosphoribosyltransferase deficiency
+1798121000000114	Peters plus syndrome
+497080018	Multiple sulphatase deficiency
+377050018	Schizencephaly
